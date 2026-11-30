@@ -1,0 +1,4 @@
+# Hardware Monitor - dependensi runtime (Windows, Linux, macOS)
+psutil>=5.9
+py-cpuinfo>=9.0
+# Untuk membuat .exe: pip install pyinstaller  (otomatis lewat build.bat)
